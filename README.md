@@ -48,7 +48,8 @@
                     <a href="#tropicalia" class="btn btn-primary btn-lg botao-inicio fw-semibold">Quero
                         conhecer!</a>
                 </div>
-                <img src="img/lossy-page1-640px-Os_Mutantes.tif (1).png"
+                <img src="![lossy-page1-650px-Os_Mutantes tif](https://github.com/user-attachments/assets/ca16fdd1-2154-4333-9edf-ff9047412cc3)
+"
                     alt="A imagem apresenta o grupo musical Os mutantes, sao tres pessoas cantando em  dois microfones"
                     title="Os mutantes - CC0 Domínio Público / Acervo Arquivo Nacional" class="img-fluid img-inicio">
 
